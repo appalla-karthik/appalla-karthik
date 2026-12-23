@@ -1,4 +1,4 @@
-<p><a href="#project-arcade"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/deck.png"><img width="100%" src="./art/deck.gif" alt="Karthik Appalla, full-stack developer in Ahmedabad. Jump to Project Arcade."></picture></a></p>
+<p><a href="#user-content-project-arcade"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/deck.png"><img width="100%" src="./art/deck.gif" alt="Karthik Appalla, full-stack developer in Ahmedabad. Jump to Project Arcade."></picture></a></p>
 
 <p><picture><source media="(max-width: 660px) and (prefers-reduced-motion: reduce)" srcset="./art/focusmobile.png"><source media="(max-width: 660px)" srcset="./art/focusmobile.gif"><source media="(prefers-reduced-motion: reduce)" srcset="./art/focus.png"><img width="100%" src="./art/focus.gif" alt="Currently building Hyperlooms. A distributed GPU network where people can share idle GPUs and run AI workloads on machines they trust."></picture></p>
 
